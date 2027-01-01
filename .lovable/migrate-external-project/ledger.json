@@ -1,11 +1,65 @@
 [
-  {"capability": "code", "source": "Vite + React Router SPA (zip)", "outcome": "migrate", "status": "pending", "next_action": "port to TanStack Start"},
-  {"capability": "schema", "source": "supabase/schema.sql (lists, tasks, triggers, RLS)", "outcome": "migrate", "status": "pending", "next_action": "apply migration"},
-  {"capability": "records", "source": "no export attached", "outcome": "migrate", "status": "pending", "next_action": "ask for CSV exports if the user has existing data"},
-  {"capability": "auth identities", "source": "Supabase email/password", "outcome": "migrate", "status": "pending", "next_action": "enable email sign-in; ask for user export if accounts exist"},
-  {"capability": "authorization", "source": "owner-only RLS", "outcome": "migrate", "status": "pending", "next_action": "apply and verify policies"},
-  {"capability": "uploaded files", "source": "none", "outcome": "not_present", "status": "verified", "next_action": ""},
-  {"capability": "external providers, public endpoints, callbacks, webhooks, schedules, secrets", "source": "none", "outcome": "not_present", "status": "verified", "next_action": ""},
-  {"capability": "cutover", "source": "Vercel hosting (README)", "outcome": "preserve", "status": "pending", "next_action": "verify Vercel build; user deploys and adds Vercel address to redirect URLs"},
-  {"capability": "verification", "source": "", "outcome": "migrate", "status": "pending", "next_action": "run build and browser checks"}
+  {
+    "capability": "code",
+    "source": "Vite + React Router SPA (zip)",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "schema",
+    "source": "supabase/schema.sql (lists, tasks, triggers, RLS)",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "records",
+    "source": "no export attached",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "import if the user sends CSV exports of existing lists and tasks"
+  },
+  {
+    "capability": "auth identities",
+    "source": "Supabase email/password",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "sign-in works; import users only if the user has existing accounts"
+  },
+  {
+    "capability": "authorization",
+    "source": "owner-only RLS",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "uploaded files",
+    "source": "none",
+    "outcome": "not_present",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "external providers, public endpoints, callbacks, webhooks, schedules, secrets",
+    "source": "none",
+    "outcome": "not_present",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "cutover",
+    "source": "Vercel hosting (README)",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "user deploys on Vercel and adds the Vercel address to Redirect URLs"
+  },
+  {
+    "capability": "verification",
+    "source": "",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "confirmation email link and live Vercel site not yet checked"
+  }
 ]
