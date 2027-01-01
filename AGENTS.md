@@ -45,3 +45,7 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## Architecture
+
+- Data is read and written from the browser with the signed-in user's session (RLS is the guard); avoid server functions that need secrets, because the app is also hosted on Vercel, which does not have them.
