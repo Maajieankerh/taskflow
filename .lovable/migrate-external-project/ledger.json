@@ -53,13 +53,13 @@
     "source": "Vercel hosting (README)",
     "outcome": "preserve",
     "status": "pending",
-    "next_action": "user deploys on Vercel and adds the Vercel address to Redirect URLs"
+    "next_action": "user deploys on Vercel"
   },
   {
     "capability": "verification",
     "source": "",
     "outcome": "migrate",
     "status": "pending",
-    "next_action": "confirmation email link and live Vercel site not yet checked"
+    "next_action": "live Vercel site not yet checked"
   }
 ]
